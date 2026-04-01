@@ -13,8 +13,10 @@ export default function Home() {
           priority
           className="animate-[wiggle_6s_linear_infinite]"
         />
-        <h1 className="absolute text-center font-light text-3xl md:text-6xl mix-blend-difference">
-          Under Construction
+        <h1 className="absolute text-center font-bold tracking-tighter leading-none text-6xl md:text-8xl mix-blend-difference">
+          Under
+          <br />
+          Construction
         </h1>
       </div>
       <footer className="w-full flex flex-col-reverse md:flex-row items-center justify-between gap-1 p-4 text-sm">

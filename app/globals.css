@@ -21,3 +21,11 @@ body {
   color: var(--foreground);
   font-family: Arvo, Arial, Helvetica, sans-serif;
 }
+
+* {
+  scrollbar-width: none;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+}
