@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "svg-to-ico public/logo.svg app/favicon.ico && next build",
     "start": "next start",
     "lint": "eslint"
   },
@@ -20,6 +20,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.2",
+    "svg-to-ico": "1.1.1",
     "tailwindcss": "^4",
     "typescript": "^5"
   }
